@@ -1,0 +1,93 @@
+{
+  "quizTopics": {
+    "indian-history": [
+      {
+        "question": "Who was the first Prime Minister of India?",
+        "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "Sardar Patel", "Subhash Chandra Bose"],
+        "answer": "Jawaharlal Nehru"
+      },
+      {
+        "question": "In which year did India gain independence?",
+        "options": ["1942", "1945", "1947", "1950"],
+        "answer": "1947"
+      },
+      {
+        "question": "Who founded the Maurya Empire?",
+        "options": ["Ashoka", "Chandragupta Maurya", "Akbar", "Harshavardhana"],
+        "answer": "Chandragupta Maurya"
+      }
+    ],
+
+    "general-knowledge": [
+      {
+        "question": "What is the capital of Australia?",
+        "options": ["Sydney", "Melbourne", "Canberra", "Perth"],
+        "answer": "Canberra"
+      },
+      {
+        "question": "Which planet is known as the Red Planet?",
+        "options": ["Venus", "Mars", "Jupiter", "Mercury"],
+        "answer": "Mars"
+      },
+      {
+        "question": "How many continents are there?",
+        "options": ["5", "6", "7", "8"],
+        "answer": "7"
+      }
+    ],
+
+    "Science": [
+      {
+        "question": "What is the chemical symbol of water?",
+        "options": ["O2", "H2O", "CO2", "NaCl"],
+        "answer": "H2O"
+      },
+      {
+        "question": "Which gas do plants absorb from atmosphere?",
+        "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+        "answer": "Carbon Dioxide"
+      },
+      {
+        "question": "What is the center of an atom called?",
+        "options": ["Electron", "Nucleus", "Proton", "Shell"],
+        "answer": "Nucleus"
+      }
+    ],
+
+    "Math": [
+      {
+        "question": "What is 15 × 3?",
+        "options": ["30", "45", "60", "35"],
+        "answer": "45"
+      },
+      {
+        "question": "What is the square root of 81?",
+        "options": ["7", "8", "9", "10"],
+        "answer": "9"
+      },
+      {
+        "question": "What is 25% of 200?",
+        "options": ["25", "40", "50", "75"],
+        "answer": "50"
+      }
+    ],
+
+    "Technology": [
+      {
+        "question": "What does CPU stand for?",
+        "options": ["Central Process Unit", "Central Processing Unit", "Computer Personal Unit", "Central Power Unit"],
+        "answer": "Central Processing Unit"
+      },
+      {
+        "question": "Which company developed JavaScript?",
+        "options": ["Microsoft", "Google", "Netscape", "Apple"],
+        "answer": "Netscape"
+      },
+      {
+        "question": "What does HTML stand for?",
+        "options": ["Hyper Text Markup Language", "High Tech Modern Language", "Hyper Transfer Markup Language", "Home Tool Markup Language"],
+        "answer": "Hyper Text Markup Language"
+      }
+    ]
+  }
+}
